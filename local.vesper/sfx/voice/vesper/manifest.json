@@ -1,0 +1,50 @@
+{
+  "local.vesper:voice_wake": {
+    "file": "wake.wav",
+    "vol": 0.93
+  },
+  "local.vesper:voice_mark": {
+    "file": "mark.wav",
+    "vol": 0.93
+  },
+  "local.vesper:voice_flank": {
+    "file": "flank.wav",
+    "vol": 0.93
+  },
+  "local.vesper:voice_fire": {
+    "file": "fire.wav",
+    "vol": 0.93
+  },
+  "local.vesper:voice_crown": {
+    "file": "crown.wav",
+    "vol": 0.93
+  },
+  "local.vesper:voice_hold": {
+    "file": "hold.wav",
+    "vol": 0.93
+  },
+  "local.vesper:voice_ranks": {
+    "file": "ranks.wav",
+    "vol": 0.93
+  },
+  "local.vesper:voice_rise": {
+    "file": "rise.wav",
+    "vol": 0.93
+  },
+  "local.vesper:voice_repeat": {
+    "file": "repeat.wav",
+    "vol": 0.93
+  },
+  "local.vesper:voice_lost": {
+    "file": "lost.wav",
+    "vol": 0.93
+  },
+  "local.vesper:voice_armor": {
+    "file": "armor.wav",
+    "vol": 0.93
+  },
+  "local.vesper:voice_lock": {
+    "file": "lock.wav",
+    "vol": 0.93
+  }
+}

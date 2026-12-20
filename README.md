@@ -1,0 +1,43 @@
+# Vesper Dynasty
+
+**A Dropnauts faction by [celticarms](https://github.com/celticarms)** · 0.4.4 public beta
+
+[Subscribe on Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3859730272) · [Download the Windows ZIP](https://github.com/celticarms/Vesper-Dynasty/releases/download/v0.4.4/Vesper-Dynasty-0.4.4.zip) · [Field guide](local.vesper/README.md) · [Gallery](docs/README.md) · [Release notes](RELEASE_NOTES.md)
+
+![A Tomb Obelisk leads a Vesper attack at Kesane Free Port](docs/gallery/01-Tomb-Obelisk.jpg)
+
+You put a missile through a Tomb Obelisk. Ten seconds later, it’s firing again. Somewhere behind the rifle line, a machine with a forked gold crest is still standing.
+
+**Kill the last Cantor.** Every other Vesper on that battlefield can return at 40% health while a Cantor survives. That includes the Hollow Regent, the armoured vehicles and the fighters strafing your squad.
+
+## From orbit to the landing pad
+
+The Nightspire takes ten campaign minutes to reach its first target. Open **Ctrl+Shift+V** to track the ship. Intercept it in orbit and fight through its Razor escorts, or land at a temporary outdoor FOB on the affected planet and select **Purge the vault**. Left alone, a tomb world can send out an invasion fleet of its own.
+
+For a local fight, choose **Wake the vault** at an eligible FOB. Each site sends three waves.
+
+| Difficulty | The Watch | The Choir | The Hollow Crown |
+| --- | ---: | ---: | ---: |
+| Recruit | 6 | 9 | 12 |
+| Veteran | 8 | 11 | 14 |
+| Ironclad | 10 | 13 | 16 |
+
+These totals include vehicles and aircraft in purge battles. Reconstructed units can fight again in the same wave. Look for green rings and listen for the robotic calls. Drag the field guide beside the battlefield to read the Dynasty’s 26-letter alphabet.
+
+## Play on Windows
+
+**Keep a separate pre-mod save.** The Dynasty fights every other faction and can take territory. To roll back, disable the mod, reload mods and open your original save.
+
+1. Subscribe on [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3859730272) or download **Vesper-Dynasty-0.4.4.zip** from [Releases](https://github.com/celticarms/Vesper-Dynasty/releases/tag/v0.4.4). For a manual install, extract the `local.vesper` folder into `%APPDATA%\Dropnauts\mods`. Keep one copy. Manual installations take priority.
+2. Open **Mods**, enable **Vesper Dynasty**, allow **Run Code** and select **Reload mods**. Reapprove updated code when prompted. Voraxis Hive is optional.
+3. Load a campaign and press **Ctrl+Shift+V**. The panel leaves combat running.
+
+Tested in Windows single-player. Live co-op is untested. Some behaviour relies on internal game interfaces, so updates to Dropnauts may affect compatibility. See the [field guide](local.vesper/README.md) for the tested build and save details.
+
+## Report a battle
+
+[Open an issue](https://github.com/celticarms/Vesper-Dynasty/issues/new) with your difficulty, wave, weapons, FOB defences and what happened to the Cantor. For a bug, include your game version and other active mods.
+
+## Test and package
+
+Run `node --test test-vesper.mjs test-vesper-damage.mjs test-vesper-invasion.mjs` with a current Node.js installation. Run `./build-release.ps1` in PowerShell 7 to build the player ZIP. The script reads the 63 listed files and preserves their bytes. Compare the result with [SHA256SUMS.txt](SHA256SUMS.txt).

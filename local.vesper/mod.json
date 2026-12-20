@@ -1,0 +1,11 @@
+{
+  "id": "local.vesper",
+  "name": "Vesper Dynasty",
+  "version": "0.4.4",
+  "author": "celticarms",
+  "description": "Intercept the Nightspire or purge the tomb worlds it awakens. Face 6 to 16 machines per vault wave. Kill the last Cantor to stop reconstruction. Allow Run Code for invasions, vaults and robotic sounds. Ctrl+Shift+V opens the field guide.",
+  "api": 2,
+  "requires": { "api": 2, "caps": ["table:OUTFITS", "table:FACTIONS", "table:ENEMY_VEHICLES", "table:DRONES", "table:WEAPONS", "api:registerCampaignField", "api:registerOrder"] },
+  "seedMode": "pool",
+  "script": "main.js"
+}

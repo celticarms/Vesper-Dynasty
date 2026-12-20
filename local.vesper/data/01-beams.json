@@ -1,0 +1,347 @@
+[
+  {
+    "table": "WDEF",
+    "add": {
+      "local.vesper:splinter": {
+        "cls": "rifle",
+        "prop": "local.vesper:splinterModel",
+        "sfx": "local.vesper:splinter",
+        "tracer": 4849552,
+        "eff": 26,
+        "range": 37,
+        "dmg": 31,
+        "matDmg": 6,
+        "ap": 4,
+        "acc": 0.59,
+        "modes": [
+          "burst"
+        ],
+        "mode": "burst",
+        "rof": 0.176,
+        "cdSingle": 0.84,
+        "gap": 0.84,
+        "burstN": 2,
+        "autoN": [
+          2,
+          2
+        ],
+        "recoil": 0.12,
+        "recover": 1.5,
+        "supp": 0.092,
+        "suppR": 2.8,
+        "pen": 1,
+        "prec": 0.025,
+        "mag": 20,
+        "mags": 6,
+        "reload": 2.95
+      },
+      "local.vesper:needleGun": {
+        "cls": "smg",
+        "prop": "local.vesper:needleGunModel",
+        "sfx": "local.vesper:needleGun",
+        "tracer": 4849552,
+        "eff": 16,
+        "range": 23,
+        "dmg": 16,
+        "matDmg": 6,
+        "ap": 2,
+        "acc": 0.53,
+        "modes": [
+          "burst"
+        ],
+        "mode": "burst",
+        "rof": 0.077,
+        "cdSingle": 0.79,
+        "gap": 0.79,
+        "burstN": 4,
+        "autoN": [
+          4,
+          4
+        ],
+        "recoil": 0.12,
+        "recover": 1.5,
+        "supp": 0.092,
+        "suppR": 2.8,
+        "pen": 1,
+        "prec": 0.025,
+        "mag": 32,
+        "mags": 6,
+        "reload": 2.95
+      },
+      "local.vesper:furnace": {
+        "cls": "mg",
+        "prop": "local.vesper:furnaceModel",
+        "sfx": "local.vesper:furnace",
+        "tracer": 4849552,
+        "eff": 27,
+        "range": 39,
+        "dmg": 26,
+        "matDmg": 10,
+        "ap": 3,
+        "acc": 0.47,
+        "modes": [
+          "burst"
+        ],
+        "mode": "burst",
+        "rof": 0.113,
+        "cdSingle": 1.21,
+        "gap": 1.21,
+        "burstN": 6,
+        "autoN": [
+          6,
+          6
+        ],
+        "recoil": 0.12,
+        "recover": 1.5,
+        "supp": 0.17,
+        "suppR": 3.6,
+        "pen": 1,
+        "prec": 0.025,
+        "mag": 60,
+        "mags": 6,
+        "reload": 4.8
+      },
+      "local.vesper:chime": {
+        "cls": "marksman",
+        "prop": "local.vesper:chimeModel",
+        "sfx": "local.vesper:chime",
+        "tracer": 4849552,
+        "eff": 37,
+        "range": 54,
+        "dmg": 62,
+        "matDmg": 21,
+        "ap": 7,
+        "acc": 0.73,
+        "modes": [
+          "single"
+        ],
+        "mode": "single",
+        "rof": 0.176,
+        "cdSingle": 1.62,
+        "gap": 1.62,
+        "burstN": 1,
+        "autoN": [
+          1,
+          1
+        ],
+        "recoil": 0.31,
+        "recover": 1.5,
+        "supp": 0.092,
+        "suppR": 2.8,
+        "pen": 3,
+        "prec": 0.08,
+        "mag": 8,
+        "mags": 6,
+        "reload": 2.95
+      },
+      "local.vesper:guardSplinter": {
+        "cls": "rifle",
+        "prop": "local.vesper:splinterModel",
+        "sfx": "local.vesper:splinter",
+        "tracer": 4849552,
+        "eff": 26,
+        "range": 37,
+        "dmg": 28,
+        "matDmg": 6,
+        "ap": 4,
+        "acc": 0.59,
+        "modes": [
+          "burst"
+        ],
+        "mode": "burst",
+        "rof": 0.176,
+        "cdSingle": 0.84,
+        "gap": 0.84,
+        "burstN": 2,
+        "autoN": [
+          2,
+          2
+        ],
+        "recoil": 0.12,
+        "recover": 1.5,
+        "supp": 0.092,
+        "suppR": 2.8,
+        "pen": 1,
+        "prec": 0.025,
+        "mag": 20,
+        "mags": 6,
+        "reload": 2.95
+      },
+      "local.vesper:regentChime": {
+        "cls": "marksman",
+        "prop": "local.vesper:chimeModel",
+        "sfx": "local.vesper:chime",
+        "tracer": 4849552,
+        "eff": 37,
+        "range": 54,
+        "dmg": 54,
+        "matDmg": 21,
+        "ap": 7,
+        "acc": 0.73,
+        "modes": [
+          "single"
+        ],
+        "mode": "single",
+        "rof": 0.176,
+        "cdSingle": 1.62,
+        "gap": 1.62,
+        "burstN": 1,
+        "autoN": [
+          1,
+          1
+        ],
+        "recoil": 0.31,
+        "recover": 1.5,
+        "supp": 0.092,
+        "suppR": 2.8,
+        "pen": 3,
+        "prec": 0.08,
+        "mag": 8,
+        "mags": 6,
+        "reload": 2.95
+      }
+    }
+  },
+  {
+    "table": "GUNS",
+    "add": {
+      "local.vesper:splinter": {
+        "cost": 27,
+        "roles": [
+          "rifleman",
+          "leader"
+        ]
+      },
+      "local.vesper:needleGun": {
+        "cost": 19,
+        "roles": [
+          "medic",
+          "engineer",
+          "recon"
+        ]
+      },
+      "local.vesper:furnace": {
+        "cost": 35,
+        "roles": [
+          "gunner"
+        ]
+      }
+    }
+  },
+  {
+    "table": "WINFO",
+    "add": {
+      "local.vesper:splinter": {
+        "cls": "Pulse rifle",
+        "model": "Splinter Array",
+        "maker": "Vesper Dynasty",
+        "cal": "Jade cell",
+        "act": "Induction rails",
+        "kg": 4.3,
+        "side": "squad",
+        "d": [
+          "Twin pulses peel plates away from the target.",
+          "37 m maximum range. 4 armour penetration."
+        ]
+      },
+      "local.vesper:needleGun": {
+        "cls": "Machine carbine",
+        "model": "Needle Driver",
+        "maker": "Vesper Dynasty",
+        "cal": "Jade cell",
+        "act": "Induction rails",
+        "kg": 2.8,
+        "side": "squad",
+        "d": [
+          "Short volleys for fighting inside the vault.",
+          "23 m maximum range. 2 armour penetration."
+        ]
+      },
+      "local.vesper:furnace": {
+        "cls": "Heavy emitter",
+        "model": "Star Furnace",
+        "maker": "Vesper Dynasty",
+        "cal": "Jade cell",
+        "act": "Induction rails",
+        "kg": 8.1,
+        "side": "squad",
+        "d": [
+          "A six-pulse volley pins a firing line.",
+          "39 m maximum range. 3 armour penetration."
+        ]
+      },
+      "local.vesper:chime": {
+        "cls": "Lance rifle",
+        "model": "Death Chime",
+        "maker": "Vesper Dynasty",
+        "cal": "Jade cell",
+        "act": "Induction rails",
+        "kg": 5.9,
+        "side": "squad",
+        "d": [
+          "A long, piercing note from the royal guard.",
+          "54 m maximum range. 7 armour penetration."
+        ]
+      },
+      "local.vesper:guardSplinter": {
+        "cls": "Pulse rifle",
+        "model": "Splinter Array",
+        "maker": "Vesper Dynasty",
+        "cal": "Jade cell",
+        "act": "Induction rails",
+        "kg": 4.3,
+        "side": "squad",
+        "d": [
+          "Cairn Guard variant. Two pulses at 28 base damage each.",
+          "37 m maximum range. 4 armour penetration."
+        ]
+      },
+      "local.vesper:regentChime": {
+        "cls": "Lance rifle",
+        "model": "Death Chime",
+        "maker": "Vesper Dynasty",
+        "cal": "Jade cell",
+        "act": "Induction rails",
+        "kg": 5.9,
+        "side": "squad",
+        "d": [
+          "Hollow Regent variant. One shot at 54 base damage.",
+          "54 m maximum range. 7 armour penetration."
+        ]
+      },
+      "local.vesper:prismRay": {
+        "cls": "Siege emitter",
+        "model": "Prism Lance",
+        "maker": "Vesper Dynasty",
+        "cal": "Jade core",
+        "act": "Beam array",
+        "kg": 1200,
+        "side": "mount",
+        "d": [
+          "A converging green ray from the split crown.",
+          "44 m maximum range. 25 armour penetration."
+        ]
+      }
+    }
+  },
+  {
+    "table": "WEAPONS",
+    "add": {
+      "local.vesper:prismRay": {
+        "range": 44,
+        "cd": 0.1,
+        "burst": 1,
+        "burstGap": 4.5,
+        "dmg": 90,
+        "acc": 0.72,
+        "tracer": 4390785,
+        "ap": 25,
+        "splash": [
+          0.65,
+          4.5
+        ],
+        "sound": "local.vesper:prismRay"
+      }
+    }
+  }
+]

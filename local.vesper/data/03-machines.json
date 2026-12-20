@@ -1,0 +1,125 @@
+[
+  {
+    "table": "WEAPONS",
+    "add": {
+      "local.vesper:skimmerRay": {
+        "range": 35,
+        "dmg": 26,
+        "ap": 8,
+        "burst": 3,
+        "cd": 0.162,
+        "burstGap": 2.75,
+        "acc": 0.66,
+        "tracer": 4390785,
+        "sound": "local.vesper:prismRay"
+      },
+      "local.vesper:obeliskRay": {
+        "range": 49,
+        "dmg": 124,
+        "ap": 29,
+        "burst": 1,
+        "cd": 0.2,
+        "burstGap": 5.9,
+        "acc": 0.75,
+        "tracer": 4390785,
+        "sound": "local.vesper:prismRay",
+        "splash": [
+          0.58,
+          5.1
+        ]
+      }
+    }
+  },
+  {
+    "table": "WINFO",
+    "add": {
+      "local.vesper:skimmerRay": {
+        "cls": "Pulse emitter",
+        "model": "Crescent Driver",
+        "maker": "Vesper Dynasty",
+        "cal": "Jade core",
+        "act": "Beam array",
+        "kg": 246,
+        "side": "mount",
+        "d": [
+          "Three rapid green pulses from the skimmer’s open rails.",
+          "35 m maximum range. 8 armour penetration."
+        ]
+      },
+      "local.vesper:obeliskRay": {
+        "cls": "Siege emitter",
+        "model": "Sepulchral Lance",
+        "maker": "Vesper Dynasty",
+        "cal": "Jade core",
+        "act": "Beam array",
+        "kg": 1490,
+        "side": "mount",
+        "d": [
+          "A concentrated beam bursts on impact. Separate your troops.",
+          "49 m maximum range. 29 armour penetration."
+        ]
+      }
+    }
+  },
+  {
+    "table": "ENEMY_VEHICLES",
+    "add": {
+      "local.vesper:skimmer": {
+        "label": "Vesper Skimmer",
+        "chassis": "apc",
+        "props": {
+          "hull": "local.vesper:skimmer",
+          "turret": "local.vesper:skimmerTurret"
+        },
+        "mount": {
+          "x": -0.48,
+          "y": 1.26,
+          "traverse": 2.75
+        },
+        "bbox": [
+          4.834,
+          1.26,
+          4.105
+        ],
+        "hp": 278,
+        "armour": 5,
+        "weapon": "local.vesper:skimmerRay",
+        "speed": 9.5,
+        "threat": 4,
+        "unlock": 2,
+        "carries": 0,
+        "crew": "local.vesper:needle",
+        "fallback": "local.vesper:needle",
+        "info": "A fast crescent skimmer that fires in bursts of three."
+      },
+      "local.vesper:obelisk": {
+        "label": "Tomb Obelisk",
+        "chassis": "tank",
+        "props": {
+          "hull": "local.vesper:obelisk",
+          "turret": "local.vesper:obeliskTurret"
+        },
+        "mount": {
+          "x": -0.4,
+          "y": 1.7,
+          "traverse": 1.02
+        },
+        "bbox": [
+          7.69,
+          1.7,
+          4.711
+        ],
+        "hp": 650,
+        "armour": 14,
+        "weapon": "local.vesper:obeliskRay",
+        "speed": 3.4,
+        "threat": 10,
+        "unlock": 6,
+        "carries": 0,
+        "crew": "local.vesper:pall",
+        "fallback": "local.vesper:pall",
+        "info": "A slow siege tank with a rotating obelisk and a long-range energy lance."
+      }
+    }
+  }
+]

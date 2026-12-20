@@ -1,0 +1,30 @@
+{
+  "local.vesper:splinter": {
+    "file": "splinter.wav",
+    "vol": 0.69
+  },
+  "local.vesper:needleGun": {
+    "file": "needleGun.wav",
+    "vol": 0.69
+  },
+  "local.vesper:furnace": {
+    "file": "furnace.wav",
+    "vol": 0.69
+  },
+  "local.vesper:chime": {
+    "file": "chime.wav",
+    "vol": 0.69
+  },
+  "local.vesper:prismRay": {
+    "file": "prismRay.wav",
+    "vol": 0.69
+  },
+  "local.vesper:return": {
+    "file": "return.wav",
+    "vol": 0.69
+  },
+  "local.vesper:seal": {
+    "file": "seal.wav",
+    "vol": 0.69
+  }
+}

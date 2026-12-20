@@ -1,0 +1,50 @@
+{
+  "local.vesper:hit1": {
+    "file": "hit1.wav",
+    "vol": 0.62,
+    "rate": [
+      0.97,
+      1.03
+    ]
+  },
+  "local.vesper:hit2": {
+    "file": "hit2.wav",
+    "vol": 0.62,
+    "rate": [
+      0.97,
+      1.03
+    ]
+  },
+  "local.vesper:hit3": {
+    "file": "hit3.wav",
+    "vol": 0.62,
+    "rate": [
+      0.97,
+      1.03
+    ]
+  },
+  "local.vesper:death1": {
+    "file": "death1.wav",
+    "vol": 0.83,
+    "rate": [
+      0.97,
+      1.03
+    ]
+  },
+  "local.vesper:death2": {
+    "file": "death2.wav",
+    "vol": 0.83,
+    "rate": [
+      0.97,
+      1.03
+    ]
+  },
+  "local.vesper:death3": {
+    "file": "death3.wav",
+    "vol": 0.83,
+    "rate": [
+      0.97,
+      1.03
+    ]
+  }
+}

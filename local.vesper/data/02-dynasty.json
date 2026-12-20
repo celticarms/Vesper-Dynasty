@@ -1,0 +1,250 @@
+[
+  {
+    "table": "CULTURES",
+    "add": {
+      "local.vesper:choir": {
+        "label": "Vesper vaults",
+        "first": [
+          "Ash",
+          "Kol",
+          "Hesh",
+          "Vey",
+          "Zir",
+          "Ekra",
+          "Sor",
+          "Meren",
+          "Ix",
+          "Raan",
+          "Eris",
+          "Akra",
+          "Kyr",
+          "Umm",
+          "Inis",
+          "Ivr"
+        ],
+        "last": [
+          "of Glass",
+          "of Salt",
+          "the Last",
+          "the Dim",
+          "of Jade",
+          "of Ash",
+          "of Bones",
+          "of Noon",
+          "the Lost",
+          "of Night",
+          "the Elder",
+          "of Silence",
+          "of Iron",
+          "of Ice",
+          "of Gold",
+          "the First"
+        ]
+      }
+    }
+  },
+  {
+    "table": "ARCHETYPES",
+    "add": {
+      "local.vesper:cairn": {
+        "label": "Cairn Guard",
+        "weapon": "local.vesper:guardSplinter",
+        "outfit": "local.vesper:cairn",
+        "maxHp": 106,
+        "threat": 2,
+        "unlock": 1,
+        "speed": 2.65,
+        "mode": "assault",
+        "kit": "vest",
+        "fearless": true
+      },
+      "local.vesper:needle": {
+        "label": "Needle",
+        "weapon": "local.vesper:needleGun",
+        "outfit": "local.vesper:needle",
+        "maxHp": 78,
+        "threat": 1.55,
+        "unlock": 1,
+        "speed": 4.4,
+        "mode": "flank",
+        "kit": "rags",
+        "fearless": true
+      },
+      "local.vesper:pall": {
+        "label": "Pallbearer",
+        "weapon": "local.vesper:furnace",
+        "outfit": "local.vesper:pall",
+        "maxHp": 164,
+        "threat": 3.4,
+        "unlock": 2,
+        "speed": 2.1,
+        "mode": "suppress",
+        "kit": "plate",
+        "fearless": true
+      },
+      "local.vesper:cantor": {
+        "label": "Cantor",
+        "weapon": "local.vesper:chime",
+        "outfit": "local.vesper:cantor",
+        "maxHp": 118,
+        "threat": 3.2,
+        "unlock": 2,
+        "speed": 2.65,
+        "mode": "overwatch",
+        "kit": "vest",
+        "fearless": true
+      },
+      "local.vesper:regent": {
+        "label": "Hollow Regent",
+        "weapon": "local.vesper:regentChime",
+        "outfit": "local.vesper:regent",
+        "maxHp": 570,
+        "threat": 8,
+        "unlock": 5,
+        "speed": 2.25,
+        "mode": "assault",
+        "kit": "heavy",
+        "fearless": true
+      }
+    }
+  },
+  {
+    "table": "ENEMY_VEHICLES",
+    "add": {
+      "local.vesper:barge": {
+        "label": "Prism Barge",
+        "chassis": "tank",
+        "props": {
+          "hull": "local.vesper:barge",
+          "turret": "local.vesper:prism"
+        },
+        "mount": {
+          "x": -0.45,
+          "y": 1.639
+        },
+        "bbox": [
+          6.68,
+          1.82,
+          3.95
+        ],
+        "hp": 590,
+        "armour": 11,
+        "weapon": "local.vesper:prismRay",
+        "speed": 4.8,
+        "threat": 7,
+        "unlock": 4,
+        "crew": "local.vesper:cairn",
+        "fallback": "local.vesper:pall",
+        "info": "Armoured siege barge with a rotating split crown."
+      }
+    }
+  },
+  {
+    "table": "ROSTERS",
+    "add": {
+      "local.vesper:dynasty": {
+        "name": "Vesper Dynasty",
+        "faction": "local.vesper:dynasty",
+        "profile": "colonial",
+        "garb": "local.vesper:cairn",
+        "aggression": 0.85,
+        "landerChance": 0,
+        "names": [
+          "Keeper",
+          "Witness",
+          "Sentinel",
+          "Votary"
+        ],
+        "paint": {
+          "hFatigue": 1055264,
+          "hArmor": 4875369,
+          "hHood": 12439495,
+          "hBand": 13804382,
+          "hRust": 8739124,
+          "hMetal": 8494236,
+          "visor": 4849552
+        },
+        "weights": {
+          "local.vesper:cairn": 6,
+          "local.vesper:needle": 3,
+          "local.vesper:pall": 1.7,
+          "local.vesper:cantor": 1.2
+        },
+        "lander": "local.vesper:descent",
+        "vehicles": [
+          "local.vesper:skimmer",
+          "local.vesper:barge",
+          "local.vesper:obelisk"
+        ],
+        "drones": [],
+        "air": [],
+        "airChance": 0
+      }
+    }
+  },
+  {
+    "table": "ROSTER_GARB",
+    "add": {
+      "local.vesper:dynasty": "local.vesper:cairn"
+    }
+  },
+  {
+    "table": "FACTION_GARB",
+    "add": {
+      "local.vesper:dynasty": "local.vesper:cairn"
+    }
+  },
+  {
+    "table": "LIVERIES",
+    "add": {
+      "local.vesper:dynasty": {
+        "k": "local.vesper:dynasty",
+        "name": "Vesper",
+        "base": 1055264,
+        "base2": 4875369,
+        "acc": 13804382,
+        "cloth": 1337432,
+        "lamp": 4849552,
+        "mark": "ring",
+        "code": "VSP",
+        "pat": "band",
+        "rust": 0,
+        "haz": false,
+        "kit": "choir"
+      }
+    }
+  },
+  {
+    "table": "GALAXY_KIT",
+    "add": {
+      "local.vesper:dynasty": "choir"
+    }
+  },
+  {
+    "table": "FACTIONS",
+    "add": {
+      "local.vesper:dynasty": {
+        "name": "Vesper Dynasty",
+        "short": "Vesper",
+        "glyph": "diamond",
+        "col": "#59ed98",
+        "roster": "local.vesper:dynasty",
+        "culture": "local.vesper:choir",
+        "aggression": 0.81,
+        "rep0": -100,
+        "trades": false,
+        "bribable": false,
+        "info": "The Crown archived its people inside metal bodies before their sun went dark. Now the vaults hear footsteps overhead.",
+        "galaxy": {
+          "systems": 3,
+          "from": [
+            "lost",
+            "raiders",
+            "frontier"
+          ],
+          "like": "syndicate"
+        }
+      }
+    }
+  }
+]

@@ -1,0 +1,9 @@
+local.vesper/** -text
+*.jpg binary
+*.png binary
+*.wav binary
+*.md text eol=lf
+local.vesper/README.md -text
+*.ps1 text eol=lf
+*.mjs text eol=lf
+SHA256SUMS.txt text eol=lf

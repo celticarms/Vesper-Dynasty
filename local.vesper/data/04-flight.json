@@ -1,0 +1,103 @@
+[
+  {
+    "table": "WEAPONS",
+    "add": {
+      "local.vesper:wispRay": {
+        "range": 26,
+        "dmg": 8,
+        "acc": 0.72,
+        "burst": 2,
+        "cd": 0.17,
+        "burstGap": 2.18,
+        "tracer": 4849552,
+        "sound": "local.vesper:needleGun"
+      },
+      "local.vesper:razorRay": {
+        "range": 35,
+        "dmg": 13,
+        "acc": 0.69,
+        "burst": 4,
+        "cd": 0.115,
+        "burstGap": 2.74,
+        "tracer": 4849552,
+        "sound": "local.vesper:splinter"
+      }
+    }
+  },
+  {
+    "table": "WINFO",
+    "add": {
+      "local.vesper:wispRay": {
+        "cls": "Aerial emitter",
+        "model": "Watchlight",
+        "maker": "Vesper Dynasty",
+        "cal": "Jade cell",
+        "act": "Induction rails",
+        "kg": 3,
+        "side": "mount",
+        "d": [
+          "A paired pulse from the centre of the ring.",
+          "26 m maximum range."
+        ]
+      },
+      "local.vesper:razorRay": {
+        "cls": "Aerial emitter",
+        "model": "Razor Lance",
+        "maker": "Vesper Dynasty",
+        "cal": "Jade cell",
+        "act": "Induction rails",
+        "kg": 19,
+        "side": "mount",
+        "d": [
+          "A four-pulse sweep on each attack run.",
+          "35 m maximum range."
+        ]
+      }
+    }
+  },
+  {
+    "table": "DRONES",
+    "add": {
+      "local.vesper:raiderWisp": {
+        "name": "Wisp",
+        "prop": "local.vesper:wispModel",
+        "bbox": [
+          1.75,
+          0.86,
+          1.74
+        ],
+        "hp": 32,
+        "armour": 0,
+        "alt": 7,
+        "speed": 9,
+        "sight": 30,
+        "leash": 0,
+        "fuel": 0,
+        "stage": 99,
+        "weapon": "local.vesper:wispRay",
+        "hostileOnly": true,
+        "info": "Hovering reconnaissance probe"
+      },
+      "local.vesper:raiderRazor": {
+        "name": "Razor",
+        "prop": "local.vesper:razorModel",
+        "bbox": [
+          2.89,
+          0.75,
+          4.62
+        ],
+        "hp": 68,
+        "armour": 1,
+        "alt": 11,
+        "speed": 16,
+        "sight": 30,
+        "leash": 0,
+        "fuel": 0,
+        "stage": 99,
+        "weapon": "local.vesper:razorRay",
+        "hostileOnly": true,
+        "info": "Atmospheric strike fighter"
+      }
+    }
+  }
+]

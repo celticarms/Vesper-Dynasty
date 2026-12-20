@@ -1,0 +1,249 @@
+[
+  {
+    "id": "local.vesper:splinterModel",
+    "name": "Splinter Array",
+    "bbox": [
+      1.017,
+      0.29,
+      0.122
+    ],
+    "source": "module",
+    "placeholder": false,
+    "worlds": [
+      "units-hostile",
+      "units-friendly"
+    ],
+    "tags": [
+      "hand-weapon"
+    ],
+    "description": "Splinter Array • charged beam weapon"
+  },
+  {
+    "id": "local.vesper:needleGunModel",
+    "name": "Needle Driver",
+    "bbox": [
+      0.772,
+      0.29,
+      0.122
+    ],
+    "source": "module",
+    "placeholder": false,
+    "worlds": [
+      "units-hostile",
+      "units-friendly"
+    ],
+    "tags": [
+      "hand-weapon"
+    ],
+    "description": "Needle Driver • charged beam weapon"
+  },
+  {
+    "id": "local.vesper:furnaceModel",
+    "name": "Star Furnace",
+    "bbox": [
+      1.132,
+      0.29,
+      0.188
+    ],
+    "source": "module",
+    "placeholder": false,
+    "worlds": [
+      "units-hostile",
+      "units-friendly"
+    ],
+    "tags": [
+      "hand-weapon"
+    ],
+    "description": "Star Furnace • charged beam weapon"
+  },
+  {
+    "id": "local.vesper:chimeModel",
+    "name": "Death Chime",
+    "bbox": [
+      1.207,
+      0.29,
+      0.122
+    ],
+    "source": "module",
+    "placeholder": false,
+    "worlds": [
+      "units-hostile",
+      "units-friendly"
+    ],
+    "tags": [
+      "hand-weapon"
+    ],
+    "description": "Death Chime • charged beam weapon"
+  },
+  {
+    "id": "local.vesper:barge",
+    "name": "Prism Barge",
+    "bbox": [
+      6.68,
+      1.82,
+      3.95
+    ],
+    "source": "module",
+    "placeholder": false,
+    "worlds": [
+      "units-hostile",
+      "units-friendly"
+    ],
+    "description": "Prism Barge • Vesper armour"
+  },
+  {
+    "id": "local.vesper:prism",
+    "name": "Prism Barge • Split crown",
+    "bbox": [
+      4.78,
+      1.692,
+      2.261
+    ],
+    "source": "module",
+    "placeholder": false,
+    "worlds": [
+      "units-hostile",
+      "units-friendly"
+    ],
+    "description": "Prism Barge • Split crown • Vesper armour"
+  },
+  {
+    "id": "local.vesper:skimmer",
+    "name": "Vesper Skimmer",
+    "bbox": [
+      4.834,
+      1.26,
+      4.105
+    ],
+    "source": "module",
+    "placeholder": false,
+    "worlds": [
+      "units-hostile",
+      "units-friendly"
+    ],
+    "description": "Crescent skimmer with a recessed lift disc and two hooked prow blades."
+  },
+  {
+    "id": "local.vesper:skimmerTurret",
+    "name": "Crescent Driver",
+    "bbox": [
+      2.569,
+      0.75,
+      1.22
+    ],
+    "source": "module",
+    "placeholder": false,
+    "worlds": [
+      "units-hostile",
+      "units-friendly"
+    ],
+    "description": "Twin open rails focus a three-pulse green beam."
+  },
+  {
+    "id": "local.vesper:obelisk",
+    "name": "Tomb Obelisk",
+    "bbox": [
+      7.69,
+      1.7,
+      4.711
+    ],
+    "source": "module",
+    "placeholder": false,
+    "worlds": [
+      "units-hostile",
+      "units-friendly"
+    ],
+    "description": "A sealed siege plinth with four armoured shoulders and a luminous prow."
+  },
+  {
+    "id": "local.vesper:obeliskTurret",
+    "name": "Obelisk Spire",
+    "bbox": [
+      5.591,
+      4.435,
+      2.78
+    ],
+    "source": "module",
+    "placeholder": false,
+    "worlds": [
+      "units-hostile",
+      "units-friendly"
+    ],
+    "description": "Rotating four-sided tower with an inset emerald seal, a gilded capstone and a siege lance."
+  },
+  {
+    "id": "local.vesper:nightspire",
+    "name": "Nightspire",
+    "bbox": [
+      124,
+      44,
+      84
+    ],
+    "source": "module",
+    "placeholder": false,
+    "worlds": [
+      "units-hostile",
+      "units-friendly"
+    ]
+  },
+  {
+    "id": "local.vesper:wing",
+    "name": "Razor",
+    "bbox": [
+      23,
+      5,
+      18
+    ],
+    "source": "module",
+    "placeholder": false,
+    "worlds": [
+      "units-hostile",
+      "units-friendly"
+    ]
+  },
+  {
+    "id": "local.vesper:descent",
+    "name": "Descent Gate",
+    "bbox": [
+      13,
+      4.2,
+      9
+    ],
+    "source": "module",
+    "placeholder": false,
+    "worlds": [
+      "units-hostile",
+      "units-friendly"
+    ]
+  },
+  {
+    "id": "local.vesper:wispModel",
+    "name": "Wisp",
+    "description": "A single floating optic surrounded by a segmented induction ring.",
+    "bbox": [
+      1.75,
+      0.86,
+      1.74
+    ],
+    "worlds": [
+      "units-hostile"
+    ],
+    "source": "module",
+    "placeholder": false
+  },
+  {
+    "id": "local.vesper:razorModel",
+    "name": "Razor",
+    "description": "An atmospheric strike craft with swept skeletal wings and twin jade lances.",
+    "bbox": [
+      2.89,
+      0.75,
+      4.62
+    ],
+    "worlds": [
+      "units-hostile"
+    ],
+    "source": "module",
+    "placeholder": false
+  }
+]
