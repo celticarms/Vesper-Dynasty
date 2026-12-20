@@ -362,7 +362,8 @@ export default function setup(api) {
     if(flight)api.patchTable({table:'ROSTERS',patch:{[owner]:{weights:{...api.getTable('ROSTERS')[owner].weights,[wisp]:.86,[razor]:.54}}}})
     arms.bind(core)
     damage.bind(core)
-    dossiers(core,screen.duty)
+    // An unavailable inspection panel must not prevent speech or model setup.
+    if(!dossiers(core,screen.duty))api.warn('Vesper inspection card hook unavailable.')
     signals=speech(core)
     if(signals)voice.captions(signals.show)
     else api.warn('Vesper speech bubble hook unavailable.')

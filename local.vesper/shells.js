@@ -80,10 +80,10 @@ function mask(key){
   return encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" shape-rendering="crispEdges">'+art+'</svg>')
 }
 export function dossiers(core,duty){
-    // The dossier row hook is private to the December 19 Windows build.
+    // The dossier row hook is private to the Windows renderer.
     if(!Array.isArray(core.RW)||!Object.isExtensible(core.RW)||typeof core.qe!=='function')
-      throw Error('NPC card hook unavailable')
-    if(document.getElementById('vd-masks'))return
+      return false
+    if(document.getElementById('vd-masks'))return true
     core.RW.push(u=>{
       const key=chassis(u)?.slice(ns.length)
       if(!key||u.side!=='hostile')return ''
@@ -98,4 +98,5 @@ export function dossiers(core,duty){
       'border:1px solid #458f72;background:#101f23 var(--vd-mask) center/contain no-repeat;image-rendering:pixelated}'+
       Object.keys(notes).map(k=>'.dz-npc:has(dt[data-vd="'+k+'"]){--vd-mask:url("data:image/svg+xml,'+mask(k)+'")}').join('\n')
     document.head.append(style)
+    return true
 }

@@ -1,8 +1,10 @@
-# Vesper Dynasty 0.5.0
+# Vesper Dynasty 0.5.1
 
 **By celticarms** · Public beta for Dropnauts · [Releases](https://github.com/celticarms/Vesper-Dynasty/releases) · [Report an issue](https://github.com/celticarms/Vesper-Dynasty/issues/new)
 
 The last inhabitants of a dying star stored their memories in an army of metal shells. Every vault still believes it guards the capital.
+
+**New in 0.5.1** · Updated for Steam build 27554675. The mod can now find the game module even when the startup asset list is empty or stale. An unavailable inspection panel no longer prevents models and speech from loading. Existing campaigns keep their vault progress, wave sizes and reconstruction rules.
 
 **New in 0.5.0** · All five infantry types, four weapons, three ground vehicles, two tactical aircraft and three orbital craft have new Blender models. Watch the green exhaust stretch as a Razor accelerates into a strafing run. Vesper infantry no longer carry human flashlights, so their beams no longer give away their positions at night. Wave sizes, weapon damage and reconstruction rules stay the same.
 
@@ -80,7 +82,7 @@ The faction can take up to three eligible systems on a **new** map. Existing cam
 
 Without script consent, the faction, equipment, original outfits, prop recipes and weapon sounds still load. The glowing Blender models, invasions, fleet, tactical drones, vaults, escorts, reconstruction, universal hostility, machine portraits, gun correction, robotic audio, glyphs and the Soylent exclusion require **Run Code**.
 
-This beta targets Dropnauts for Windows `0.1.0+20261220.0734.e231ebc4`. The script adapts the Voraxis Hive approach to campaign tracking, permanent hostility, burial and tactical UI. It uses documented systems, events, campaign fields, sounds and orders. The war module, battlefield feuds, soldier setup, movement, navigation, equipment, tracer effects, vehicle replacement, speech, inspection panels, colony jobs, snapshots and rewards use private game interfaces. Recheck them after game updates.
+This beta targets Dropnauts for Windows `0.1.0+20261220.1918.6e445fc1`. The script adapts the Voraxis Hive approach to campaign tracking, permanent hostility, burial and tactical UI. It uses documented systems, events, campaign fields, sounds and orders. The war module, battlefield feuds, soldier setup, movement, navigation, equipment, tracer effects, vehicle replacement, speech, inspection panels, colony jobs, snapshots and rewards use private game interfaces. Recheck them after game updates.
 
 The 17 GLBs in `models` use the game's private Three.js renderer. The script shares geometry across units and draws green halos around luminous details. The light does not change visibility or combat. A missing model falls back to its original outfit or prop. Captured weapons on human soldiers keep the game's hand renderer. Flight slots, hover physics, orbital classes and effects, faction control and voice filtering also use private interfaces specific to this game build.
 
