@@ -1,14 +1,20 @@
 # Vesper Dynasty
 
-**A Dropnauts faction by [celticarms](https://github.com/celticarms)** · 0.4.4 public beta
+**A Dropnauts faction by [celticarms](https://github.com/celticarms)** · 0.5.0 public beta
 
-[Subscribe on Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3859730272) · [Download the Windows ZIP](https://github.com/celticarms/Vesper-Dynasty/releases/download/v0.4.4/Vesper-Dynasty-0.4.4.zip) · [Field guide](local.vesper/README.md) · [Gallery](docs/README.md) · [Release notes](RELEASE_NOTES.md)
+[Subscribe on Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3859730272) · [Download the Windows ZIP](https://github.com/celticarms/Vesper-Dynasty/releases/download/v0.5.0/Vesper-Dynasty-0.5.0.zip) · [Field guide](local.vesper/README.md) · [Gallery](docs/README.md) · [Release notes](RELEASE_NOTES.md)
 
-![A Tomb Obelisk leads a Vesper attack at Kesane Free Port](docs/gallery/01-Tomb-Obelisk.jpg)
+![The Nightspire under power](docs/gallery/01-Nightspire.jpg)
 
 You put a missile through a Tomb Obelisk. Ten seconds later, it’s firing again. Somewhere behind the rifle line, a machine with a forked gold crest is still standing.
 
 **Kill the last Cantor.** Every other Vesper on that battlefield can return at 40% health while a Cantor survives. That includes the Hollow Regent, the armoured vehicles and the fighters strafing your squad.
+
+## What changed in 0.5.0
+
+The Dynasty has 17 new Blender models. Watch the green exhaust stretch behind a Razor on a strafing pass and shorten as the fighter turns. The Nightspire burns through three separate nozzles. On the ground, infantry shoulder their weapons and the Obelisk tracks its target with a rotating turret. Vesper infantry no longer use human flashlights at night. Wave sizes, damage and reconstruction timing are unchanged.
+
+![An atmospheric Razor begins its attack](docs/gallery/02-Atmospheric-Razor.jpg)
 
 ## From orbit to the landing pad
 
@@ -28,7 +34,7 @@ These totals include vehicles and aircraft in purge battles. Reconstructed units
 
 **Keep a separate pre-mod save.** The Dynasty fights every other faction and can take territory. To roll back, disable the mod, reload mods and open your original save.
 
-1. Subscribe on [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3859730272) or download **Vesper-Dynasty-0.4.4.zip** from [Releases](https://github.com/celticarms/Vesper-Dynasty/releases/tag/v0.4.4). For a manual install, extract the `local.vesper` folder into `%APPDATA%\Dropnauts\mods`. Keep one copy. Manual installations take priority.
+1. Subscribe on [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3859730272) or download **Vesper-Dynasty-0.5.0.zip** from [Releases](https://github.com/celticarms/Vesper-Dynasty/releases/tag/v0.5.0). For a manual install, extract the `local.vesper` folder into `%APPDATA%\Dropnauts\mods`. Keep one copy. Manual installations take priority.
 2. Open **Mods**, enable **Vesper Dynasty**, allow **Run Code** and select **Reload mods**. Reapprove updated code when prompted. Voraxis Hive is optional.
 3. Load a campaign and press **Ctrl+Shift+V**. The panel leaves combat running.
 
@@ -40,4 +46,4 @@ Tested in Windows single-player. Live co-op is untested. Some behaviour relies o
 
 ## Test and package
 
-Run `node --test test-vesper.mjs test-vesper-damage.mjs test-vesper-invasion.mjs` with a current Node.js installation. Run `./build-release.ps1` in PowerShell 7 to build the player ZIP. The script reads the 63 listed files and preserves their bytes. Compare the result with [SHA256SUMS.txt](SHA256SUMS.txt).
+Run `node --test test-vesper.mjs test-vesper-damage.mjs test-vesper-invasion.mjs test-vesper-models.mjs` with a current Node.js installation. Run `./build-release.ps1` in PowerShell 7 to build the player ZIP. The script reads the 83 listed files and preserves their bytes. Compare the result with [SHA256SUMS.txt](SHA256SUMS.txt).

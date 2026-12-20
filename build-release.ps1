@@ -9,11 +9,12 @@ $manifest = Get-Content -Raw -LiteralPath (Join-Path $source 'mod.json') | Conve
 if ($manifest.id -ne 'local.vesper' -or $manifest.script -ne 'main.js' -or
     $manifest.version -notmatch '^\d+\.\d+\.\d+$') { throw 'Unexpected Vesper manifest' }
 # List every model explicitly. A missing file should stop the build before
-# it creates the ZIP. A wildcard would silently omit that creature and could
+# it creates the ZIP. A wildcard would silently omit that model and could
 # also ship an artist's backup copy from the same folder.
 # Dropnauts includes the Workshop preview in the mod hash. Keep the
 # same PNG in both downloads so players from either source match.
 $files = @(
+    'README.md',
     'arsenal.js',
     'damage.js',
     'data/00-shells.json',
@@ -21,6 +22,8 @@ $files = @(
     'data/02-dynasty.json',
     'data/03-machines.json',
     'data/04-flight.json',
+    'desktop.js',
+    'drives.js',
     'fleet.js',
     'flight.js',
     'formation.js',
@@ -28,6 +31,24 @@ $files = @(
     'invasion.js',
     'main.js',
     'mod.json',
+    'models.js',
+    'models/Cairn-Guard.glb',
+    'models/Cantor.glb',
+    'models/Death-Chime.glb',
+    'models/Descent-Gate.glb',
+    'models/Hollow-Regent.glb',
+    'models/Needle-Driver.glb',
+    'models/Needle.glb',
+    'models/Nightspire.glb',
+    'models/Pallbearer.glb',
+    'models/Prism-Barge.glb',
+    'models/Razor-Atmospheric.glb',
+    'models/Razor-Orbital.glb',
+    'models/Splinter-Array.glb',
+    'models/Star-Furnace.glb',
+    'models/Tomb-Obelisk.glb',
+    'models/Vesper-Skimmer.glb',
+    'models/Wisp.glb',
     'preview.png',
     'props/barge.json',
     'props/chimeModel.json',
@@ -44,7 +65,6 @@ $files = @(
     'props/splinterModel.json',
     'props/wing.json',
     'props/wispModel.json',
-    'README.md',
     'registry.json',
     'script.js',
     'sfx/combat/chime.wav',
@@ -81,10 +101,7 @@ $files = @(
 $content = @{}
 foreach ($name in $files) {
     $content[$name] = [IO.File]::ReadAllBytes((Join-Path $source $name))
-}
-$code = [Text.Encoding]::UTF8.GetString($content['main.js'])
-if ($code -match 'VESPERTEST|local.vespertest|test-instrumented') {
-    throw 'A playtest driver is present in the release source'
+    if ($name.EndsWith('.js') -and [Text.Encoding]::UTF8.GetString($content[$name]) -match 'VESPERTEST|local.vespertest|test-instrumented') { throw "Playtest code in $name" }
 }
 $guide = [Text.Encoding]::UTF8.GetString($content['README.md'])
 if (-not $guide.StartsWith("# Vesper Dynasty $($manifest.version)" + [char]10) -and

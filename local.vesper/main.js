@@ -11,6 +11,8 @@ import {damageAudio} from './damage.js'
 import {invasion,report} from './invasion.js'
 import {fleetView} from './fleet.js'
 import {installFlight,flightRole} from './flight.js'
+import {desktop} from './desktop.js'
+import {loadModels,dressGround} from './models.js'
 const ns = 'local.vesper:'
 const owner = ns+'dynasty', mark = 'mod:'+ns+'vault', returned = 'mod:'+ns+'echo'
 const guards = ['cairn','needle','pall'].map(k=>ns+k)
@@ -250,6 +252,7 @@ export default function setup(api) {
     for(const u of g?.enemies??[])arms.equip(u)
     for(const u of g?.corpses??[])arms.equip(u)
     if(g){damage.attach(g);arms.effects(g);burial(g);war.tactical(g)}
+    dressGround(g)
   }
   const save=()=>fresh(patrol)
   const fallen=new WeakSet()
@@ -341,8 +344,9 @@ export default function setup(api) {
     }
   }
   api.registerSystem(sys)
+  if(typeof document!=='undefined')api.registerSystem({name:'models',update:dressGround})
   api.log('Vesper Dynasty ready • Ctrl+Shift+V')
-  if(typeof document!=='undefined')return import(new URL('./assets/boot-C3iwc6_q.js',document.baseURI).href).then(core=>{
+  if(typeof document!=='undefined')return desktop().then(async core=>{
     if(!war.bind(core))api.warn('Vesper war hooks unavailable on this build.')
     front=invasion(api,core,ledger)
     const types=api.getTable('VEHICLES'),skimmer=ns+'raiderSkimmer'
@@ -362,6 +366,7 @@ export default function setup(api) {
     signals=speech(core)
     if(signals)voice.captions(signals.show)
     else api.warn('Vesper speech bubble hook unavailable.')
+    await loadModels(api,core).catch(e=>api.warn('Vesper Blender renderer unavailable. '+e.message))
   }).catch(e=>api.warn('Vesper desktop hooks unavailable. '+e.message))
 }
 

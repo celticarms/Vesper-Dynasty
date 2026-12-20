@@ -1,8 +1,10 @@
-# Vesper Dynasty 0.4.4
+# Vesper Dynasty 0.5.0
 
 **By celticarms** · Public beta for Dropnauts · [Releases](https://github.com/celticarms/Vesper-Dynasty/releases) · [Report an issue](https://github.com/celticarms/Vesper-Dynasty/issues/new)
 
 The last inhabitants of a dying star stored their memories in an army of metal shells. Every vault still believes it guards the capital.
+
+**New in 0.5.0** · All five infantry types, four weapons, three ground vehicles, two tactical aircraft and three orbital craft have new Blender models. Watch the green exhaust stretch as a Razor accelerates into a strafing run. Vesper infantry no longer carry human flashlights, so their beams no longer give away their positions at night. Wave sizes, weapon damage and reconstruction rules stay the same.
 
 ## First landing
 
@@ -76,10 +78,10 @@ For an upgrade from an earlier version, keep a separate save and allow the updat
 
 The faction can take up to three eligible systems on a **new** map. Existing campaigns keep their owners on load. With code enabled Vesper joins the galaxy war and remains hostile to the player and all other powers, including Voraxis. This ends any existing agreements involving Vesper. Armies can fight for territory. On the ground other armed factions and Vesper can target one another. Native protected encounters, neutrals and civilians keep their usual rules.
 
-Without script consent, the faction, equipment, models and weapon sounds still load. Invasions, the fleet, tactical drones, vaults, escorts, reconstruction, universal hostility, machine portraits, gun correction, robotic audio, glyphs and the Soylent exclusion require **Run Code**.
+Without script consent, the faction, equipment, original outfits, prop recipes and weapon sounds still load. The glowing Blender models, invasions, fleet, tactical drones, vaults, escorts, reconstruction, universal hostility, machine portraits, gun correction, robotic audio, glyphs and the Soylent exclusion require **Run Code**.
 
-This build targets Dropnauts for Windows `0.1.0+20261219.0438.0bd3b852`. The script adapts the Voraxis Hive 1.0.11 approach to campaign tracking, permanent hostility, burial and tactical UI. It uses documented systems, events, campaign fields, sounds and orders. The war module, battlefield feuds, soldier setup, movement, navigation, equipment, tracer effects, vehicle replacement, speech, inspection panels, colony jobs, snapshots and rewards use private game interfaces. Recheck them after game updates.
+This beta targets Dropnauts for Windows `0.1.0+20261220.0734.e231ebc4`. The script adapts the Voraxis Hive approach to campaign tracking, permanent hostility, burial and tactical UI. It uses documented systems, events, campaign fields, sounds and orders. The war module, battlefield feuds, soldier setup, movement, navigation, equipment, tracer effects, vehicle replacement, speech, inspection panels, colony jobs, snapshots and rewards use private game interfaces. Recheck them after game updates.
 
-The game merges outfit parts into soldier bodies and bakes ship and vehicle models into shared meshes. Rotating turrets remain separate. Flight slots, hover physics, orbital classes and effects, faction control and voice filtering also use private interfaces specific to this game build.
+The 17 GLBs in `models` use the game's private Three.js renderer. The script shares geometry across units and draws green halos around luminous details. The light does not change visibility or combat. A missing model falls back to its original outfit or prop. Captured weapons on human soldiers keep the game's hand renderer. Flight slots, hover physics, orbital classes and effects, faction control and voice filtering also use private interfaces specific to this game build.
 
 For co-op, match game build, mod files, order and script permission on every machine. The wake and purge commands go through the host order API. Live multiplayer has not been tested. Test with a separate save before a long campaign. For a clean rollback, disable Vesper, reload mods and open the pre-mod save.

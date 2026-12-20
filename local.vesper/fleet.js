@@ -1,5 +1,6 @@
 // Enemy space classes are private to the tested Dropnauts desktop build.
 // Their props use the normal asset registry, with the bow facing +X.
+import {dressFleet} from './models.js'
 const owner='local.vesper:dynasty'
 export const fleetProps=[
   {id:'local.vesper:nightspire',name:'Nightspire',bbox:[124,44,84]},
@@ -51,6 +52,7 @@ export function fleetView(){
   return {update(dt,view){
     if(view.campaign?.encounter?.faction!==owner)return
     for(const layer of view.ext||[]){
+      dressFleet(layer,view.t)
       if(!(layer.ships instanceof Map)||bound.has(layer)||typeof layer.seg!=='function'||
           !layer.col?.isColor||!layer.dash?.isInstancedMesh)continue
       const seg=layer.seg,jade=layer.col.clone().setHex(0x42ff81)

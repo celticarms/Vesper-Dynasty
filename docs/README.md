@@ -2,34 +2,40 @@
 
 [Back to the mod](../README.md) · [Field guide](../local.vesper/README.md)
 
-These scenes were staged in Dropnauts for the 0.4.4 preview. The first five use a custom camera with the interface hidden. A normal purge spreads the units shown across several waves.
+These scenes were staged in Dropnauts for the 0.5.0 public beta using a custom camera with the interface hidden. A normal purge spreads these units across three waves.
 
-## The Tomb Obelisk
+## Nightspire
 
-![Tomb Obelisk with a Skimmer and green gunfire](gallery/01-Tomb-Obelisk.jpg)
+![Three green jets propel the Nightspire through orbit.](gallery/01-Nightspire.jpg)
 
-## The Nightspire
+## Atmospheric Razor
 
-![The tomb ship over the horizon](gallery/02-Nightspire.jpg)
+![An atmospheric Razor banks over Kesane Free Port.](gallery/02-Atmospheric-Razor.jpg)
 
-![An orbital interception in progress](gallery/03-Interception.jpg)
+## Hollow Regent
 
-## Kesane Free Port
+![The Hollow Regent advances with a rifleman and the Cantor.](gallery/03-Hollow-Regent.jpg)
 
-![Six Dropnauts defend the landing pad](gallery/04-Kesane-Free-Port.jpg)
+## Night assault
 
-![The Regent’s broken halo and the Cantor’s forked crest](gallery/05-Hollow-Regent.jpg)
+![Vesper infantry and armour open fire across the landing pad at dusk.](gallery/04-Night-assault.jpg)
 
-## Tactical view and field guide
+## Tomb Obelisk
 
-![Razors on the flanks of the Vesper formation](gallery/06-Tactical-view.jpg)
+![A Tomb Obelisk moves through the port after dark.](gallery/05-Tomb-Obelisk.jpg)
 
-![The A–Z key beside a green speech bubble](gallery/07-Field-guide.jpg)
+## Prism Barge
 
-## Model sheets
+![A Prism Barge turns its twin rails towards the defenders.](gallery/06-Prism-Barge.jpg)
 
-These reference sheets show the models and equipment included in this release.
+## Vesper Skimmer
 
-![Infantry and weapons](gallery/08-Infantry-and-weapons.jpg)
+![A crescent-shaped Skimmer closes in with the infantry.](gallery/07-Vesper-Skimmer.jpg)
 
-![Ships, vehicles and aircraft](gallery/09-Invasion-fleet.jpg)
+## Wisp
+
+![A Wisp hovers beside a Vesper rifleman.](gallery/08-Wisp.jpg)
+
+## Orbital Razor
+
+![An orbital Razor on escort duty burns through all three nozzles.](gallery/09-Orbital-Razor.jpg)

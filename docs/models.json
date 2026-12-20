@@ -1,0 +1,172 @@
+[
+  {
+    "model": "Needle",
+    "id": "local.vesper:needle",
+    "glb": "Needle.glb",
+    "triangles": 18680,
+    "vertices": 32588,
+    "emissive_materials": 4,
+    "peak_emission": 6.900000095367432,
+    "sha256": "7f27980c516451694e464bda36f815098471e125a865f8e6af8b997609d9340d"
+  },
+  {
+    "model": "Cairn Guard",
+    "id": "local.vesper:cairn",
+    "glb": "Cairn-Guard.glb",
+    "triangles": 18560,
+    "vertices": 32372,
+    "emissive_materials": 4,
+    "peak_emission": 6.900000095367432,
+    "sha256": "1be7a1afe568b3c362ef0c0b547511ef9c76d13cd507f1c25ad8b074ec425905"
+  },
+  {
+    "model": "Hollow Regent",
+    "id": "local.vesper:regent",
+    "glb": "Hollow-Regent.glb",
+    "triangles": 24748,
+    "vertices": 43082,
+    "emissive_materials": 4,
+    "peak_emission": 6.900000095367432,
+    "sha256": "aa4074896024dc6fa030a48a72d57f7e52242fe971ad18fc5c2fddc552eda587"
+  },
+  {
+    "model": "Cantor",
+    "id": "local.vesper:cantor",
+    "glb": "Cantor.glb",
+    "triangles": 23092,
+    "vertices": 40302,
+    "emissive_materials": 4,
+    "peak_emission": 6.900000095367432,
+    "sha256": "3cf0227f77a5b0f30395a8d30e254ea53d60bbffb11296183a714cc5f851f887"
+  },
+  {
+    "model": "Pallbearer",
+    "id": "local.vesper:pall",
+    "glb": "Pallbearer.glb",
+    "triangles": 21136,
+    "vertices": 36484,
+    "emissive_materials": 4,
+    "peak_emission": 6.900000095367432,
+    "sha256": "8de219bc43dae238a584cf6ee6bb2b6a57557f55a72f587539a9b18fc04ce854"
+  },
+  {
+    "model": "Needle Driver",
+    "id": "local.vesper:needleGunModel",
+    "glb": "Needle-Driver.glb",
+    "triangles": 2004,
+    "vertices": 3288,
+    "emissive_materials": 3,
+    "peak_emission": 6,
+    "sha256": "079c6e2b661ffe1144061e9f2b5d6b5ad736c7802f307da7ffac3968430c7ad4"
+  },
+  {
+    "model": "Splinter Array",
+    "id": "local.vesper:splinterModel",
+    "glb": "Splinter-Array.glb",
+    "triangles": 2124,
+    "vertices": 3480,
+    "emissive_materials": 3,
+    "peak_emission": 6,
+    "sha256": "83e3b70548c15a5144c7bbb5e6514aa651020e62dba2c6a2536fc1ae13dadabb"
+  },
+  {
+    "model": "Star Furnace",
+    "id": "local.vesper:furnaceModel",
+    "glb": "Star-Furnace.glb",
+    "triangles": 3436,
+    "vertices": 5472,
+    "emissive_materials": 3,
+    "peak_emission": 6,
+    "sha256": "6565bddd61be5c33538ce81c5fb4f66e04ca3fef631aa2b11a50d71c4ce2376c"
+  },
+  {
+    "model": "Death Chime",
+    "id": "local.vesper:chimeModel",
+    "glb": "Death-Chime.glb",
+    "triangles": 2372,
+    "vertices": 3888,
+    "emissive_materials": 3,
+    "peak_emission": 6,
+    "sha256": "322b3e0e16c6ad972edfe99eea8ef6a542c16edc8a8253f85faf1edbf1fd1235"
+  },
+  {
+    "model": "Tomb Obelisk",
+    "id": "local.vesper:obelisk",
+    "glb": "Tomb-Obelisk.glb",
+    "triangles": 17492,
+    "vertices": 29256,
+    "emissive_materials": 3,
+    "peak_emission": 6,
+    "sha256": "dfbb6f197956bebbf1a3dbf0b832c619ccc82bead7f1f637c638329885682c07"
+  },
+  {
+    "model": "Vesper Skimmer",
+    "id": "local.vesper:skimmer",
+    "glb": "Vesper-Skimmer.glb",
+    "triangles": 9276,
+    "vertices": 15552,
+    "emissive_materials": 3,
+    "peak_emission": 6,
+    "sha256": "3409bef78c7d0ac1466491888fc80c9189e0f1091895cbe3d395f9dc7552181d"
+  },
+  {
+    "model": "Prism Barge",
+    "id": "local.vesper:barge",
+    "glb": "Prism-Barge.glb",
+    "triangles": 5052,
+    "vertices": 8600,
+    "emissive_materials": 3,
+    "peak_emission": 6,
+    "sha256": "5a14b0690dcc0dc38e7dcde568ba6ef55caab5fc13bf2489c5cb502cba077a74"
+  },
+  {
+    "model": "Wisp",
+    "id": "local.vesper:wispModel",
+    "glb": "Wisp.glb",
+    "triangles": 3512,
+    "vertices": 6016,
+    "emissive_materials": 2,
+    "peak_emission": 6,
+    "sha256": "b0b0f070bfc2c1b0ddfbde618004576b5b493b87c5959867094625eb71313eec"
+  },
+  {
+    "model": "Razor   /   Atmospheric",
+    "id": "local.vesper:razorModel",
+    "glb": "Razor-Atmospheric.glb",
+    "triangles": 8256,
+    "vertices": 14000,
+    "emissive_materials": 3,
+    "peak_emission": 6,
+    "sha256": "1e299134bf7fcda79d16e80bd16607a400be7265803023b0c3c041e37a1518dd"
+  },
+  {
+    "model": "Nightspire",
+    "id": "local.vesper:nightspire",
+    "glb": "Nightspire.glb",
+    "triangles": 27136,
+    "vertices": 45816,
+    "emissive_materials": 3,
+    "peak_emission": 6,
+    "sha256": "f07fd2922c59e262c4e46079071e3a86878ecb597c55fac89a0b2417a3455ccf"
+  },
+  {
+    "model": "Razor   /   Orbital",
+    "id": "local.vesper:wing",
+    "glb": "Razor-Orbital.glb",
+    "triangles": 4788,
+    "vertices": 7944,
+    "emissive_materials": 3,
+    "peak_emission": 6,
+    "sha256": "c0faf1afb98c1974a9907d1690fc607a2e7515d07cc9351d2e5c77197e22a8d0"
+  },
+  {
+    "model": "Descent Gate",
+    "id": "local.vesper:descent",
+    "glb": "Descent-Gate.glb",
+    "triangles": 5216,
+    "vertices": 8712,
+    "emissive_materials": 3,
+    "peak_emission": 6,
+    "sha256": "72b82fa6b1d76947de2aa74c1fafec90126b555c94a93019a2d746470fd61e3c"
+  }
+]

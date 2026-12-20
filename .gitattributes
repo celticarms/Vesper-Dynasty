@@ -7,3 +7,5 @@ local.vesper/README.md -text
 *.ps1 text eol=lf
 *.mjs text eol=lf
 SHA256SUMS.txt text eol=lf
+*.glb binary
+docs/models.json text eol=lf

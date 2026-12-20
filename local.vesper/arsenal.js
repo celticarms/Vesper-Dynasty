@@ -11,7 +11,14 @@ export function arsenal(api){
     const key=chassis(u)?.slice(ns.length)
     const heavy=hull(u)
     if(!heavy&&!gun[key])return
-    if(!heavy)identify(u)
+    if(!heavy){
+      identify(u)
+      // Dropnauts rolls a torch once per soldier and caches it on the actor.
+      // Decline the kit before the night system builds its beam and light lists.
+      // Clear the active flag too when restoring a previously lit soldier.
+      u._torch=false
+      u.torchOn=false
+    }
     const name=ns+(heavy?(heavy==='barge'?'prism':heavy)+'Ray':gun[key])
     // An old save may still have the shared primary. Its variant has the
     // same magazine and model. Keep the rounds, reload and backup state.
@@ -56,6 +63,15 @@ export function arsenal(api){
       type.setup=function(u,g,...args){
         if(dynasty(u)&&u.ai&&!type.vehicle&&!type.drone)u.ai={...u.ai,arms:false,rpg:false}
         const result=setup.call(this,u,g,...args)
+        // A native vehicle or drone starts as a soldier. The live map can
+        // reveal that discarded body during the first fog pass after load.
+        // Detach only the visual placeholder once replacement succeeded.
+        const actual=u.replacement
+        if(u.consumed&&actual?.mesh&&actual.mesh!==u.mesh&&dynasty(actual)&&
+           (hull(actual)||actual.isDrone&&actual.kind?.startsWith(ns))){
+          if(u.body)u.body.pool=null
+          u.mesh?.removeFromParent?.()
+        }
         equip(u.replacement??u)
         return result
       }
