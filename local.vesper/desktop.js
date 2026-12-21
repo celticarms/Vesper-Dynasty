@@ -1,6 +1,16 @@
-// Private desktop exports. The 0734 and 1918 builds share this layout,
-// even though the boot filename changed. Keep the previous layout too.
+// The desktop game renames private exports between releases. Translate
+// them only in Vesper's view of the module, preserving the live objects.
 export function bindings(m){
+  // Steam 27560714. In particular, lw is now a wave predicate, not the
+  // operation that starts a feud. Check the combat and ship tables first.
+  if(m.zI?.wildDog && typeof m.hS?.prototype?.update==='function' &&
+     typeof m.hT?.raider?.setup==='function' && m.W3?.corvette && m.W3.lander?.ai==='descend' &&
+     typeof m.O$==='function' && typeof m.ly==='function' && typeof m.oe==='function' &&
+     typeof m.a0S?.swapWeapon==='function' && m.F5?.quad?.props?.body && typeof m.F3==='function')return {
+    ...m,hN:m.hT,VK:m.W3,OJ:m.O$,RW:m.Sf,qe:m.ql,qf:m.qm,a0w:m.a0S,a0y:m.a0U,oM:m.oT,
+    EP:m.F5,EN:m.F3,fy:m.fA,lr:m.ly,o8:m.oe,a0X:m.a1h,a0_:m.a1k,v7:m.vm,E2:m.Ei
+  }
+  // The 0734 and 1918 builds share this layout.
   if(m.zH?.wildDog && typeof m.hP?.prototype?.update==='function' &&
      typeof m.hQ?.raider?.setup==='function' && m.W2?.corvette)return {
     ...m,hN:m.hQ,VK:m.W2,OJ:m.O_,RW:m.Se,qe:m.qk,qf:m.ql,a0w:m.a0R,a0y:m.a0T,oM:m.oS,
@@ -12,7 +22,7 @@ export function bindings(m){
 }
 // Resource history can be empty when the game starts from a warm cache.
 // Prefer the game's own module URL so that we share its live tables.
-const known=['boot-Bz8EROwG.js','boot-6XlmGVVQ.js','boot-C3iwc6_q.js']
+const known=['boot-edMHXMsK.js','boot-Bz8EROwG.js','boot-6XlmGVVQ.js','boot-C3iwc6_q.js']
 export async function desktop(load=url=>import(url)){
   const base=new URL('./assets/',document.baseURI).href
   const candidates=new Set()

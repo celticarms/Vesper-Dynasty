@@ -1,14 +1,18 @@
 # Vesper Dynasty
 
-**A Dropnauts faction by [celticarms](https://github.com/celticarms)** · 0.5.1 public beta
+**A Dropnauts faction by [celticarms](https://github.com/celticarms)** · 0.5.2 public beta
 
-[Subscribe on Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3859730272) · [Download the Windows ZIP](https://github.com/celticarms/Vesper-Dynasty/releases/download/v0.5.1/Vesper-Dynasty-0.5.1.zip) · [Field guide](local.vesper/README.md) · [Gallery](docs/README.md) · [Release notes](RELEASE_NOTES.md)
+[Subscribe on Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3859730272) · [Download the Windows ZIP](https://github.com/celticarms/Vesper-Dynasty/releases/download/v0.5.2/Vesper-Dynasty-0.5.2.zip) · [Field guide](local.vesper/README.md) · [Gallery](docs/README.md) · [Release notes](RELEASE_NOTES.md)
 
 ![The Nightspire under power](docs/gallery/01-Nightspire.jpg)
 
 You put a missile through a Tomb Obelisk. Ten seconds later, it’s firing again. Somewhere behind the rifle line, a machine with a forked gold crest is still standing.
 
 **Kill the last Cantor.** Every other Vesper on that battlefield can return at 40% health while a Cantor survives. That includes the Hollow Regent, the armoured vehicles and the fighters strafing your squad.
+
+## What changed in 0.5.2
+
+Steam build 27560714 changed the game functions that Vesper uses. Version 0.5.1 could appear to load while losing invasions, aircraft, models and robotic voices. This patch restores those connections and keeps support for the previous builds.
 
 ## What changed in 0.5.1
 
@@ -38,11 +42,11 @@ These totals include vehicles and aircraft in purge battles. Reconstructed units
 
 **Keep a separate pre-mod save.** The Dynasty fights every other faction and can take territory. To roll back, disable the mod, reload mods and open your original save.
 
-1. Subscribe on [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3859730272) or download **Vesper-Dynasty-0.5.1.zip** from [Releases](https://github.com/celticarms/Vesper-Dynasty/releases/tag/v0.5.1). For a manual install, extract the `local.vesper` folder into `%APPDATA%\Dropnauts\mods`. Keep one copy. Manual installations take priority.
+1. Subscribe on [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3859730272) or download **Vesper-Dynasty-0.5.2.zip** from [Releases](https://github.com/celticarms/Vesper-Dynasty/releases/tag/v0.5.2). For a manual install, extract the `local.vesper` folder into `%APPDATA%\Dropnauts\mods`. Keep one copy. Manual installations take priority.
 2. Open **Mods**, enable **Vesper Dynasty**, allow **Run Code** and select **Reload mods**. Reapprove updated code when prompted. Voraxis Hive is optional.
 3. Load a campaign and press **Ctrl+Shift+V**. The panel leaves combat running.
 
-Tested in Windows single-player. Live co-op is untested. Some behaviour relies on internal game interfaces, so updates to Dropnauts may affect compatibility. See the [field guide](local.vesper/README.md) for the tested build and save details.
+This update targets Windows Steam build 27560714. Live co-op is untested. Some behaviour relies on internal game interfaces, so updates to Dropnauts may affect compatibility. See the [field guide](local.vesper/README.md) for the tested build and save details.
 
 ## Report a battle
 
