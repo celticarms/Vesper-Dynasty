@@ -1,6 +1,17 @@
 // The desktop game renames private exports between releases. Translate
 // them only in Vesper's view of the module, preserving the live objects.
 export function bindings(m){
+  // Steam 27638004. Settings and the opposing-unit check moved too.
+  // Check the drone name conversion before writing any flight slots.
+  if(m.AU?.wildDog && typeof m.i5?.prototype?.update==='function' &&
+     typeof m.i6?.raider?.setup==='function' && m.XH?.corvette && m.XH.lander?.ai==='descend' &&
+     typeof m.Ql==='function' && typeof m.lS==='function' && typeof m.e5==='function' &&
+     typeof m.oB==='function' && typeof m.r==='function' && typeof m.a2I?.swapWeapon==='function' &&
+     m.Go?.quad?.props?.body && typeof m.fE?.spawnDrone==='function' &&
+     typeof m.Gm==='function' && m.Gm('local.vesper:razor')==='local.vesper:raiderRazor')return {
+    ...m,hN:m.i6,VK:m.XH,OJ:m.Ql,RW:m.TK,qe:m.qM,qf:m.qN,a0w:m.a2I,a0y:m.a2K,oM:m.pi,
+    EP:m.Go,EN:m.Gm,fy:m.fE,lr:m.lS,e1:m.e5,o8:m.oB,g:m.r,a0X:m.a37,a0_:m.a3a,v7:m.rn,E2:m.Fz
+  }
   // Steam 27560714. In particular, lw is now a wave predicate, not the
   // operation that starts a feud. Check the combat and ship tables first.
   if(m.zI?.wildDog && typeof m.hS?.prototype?.update==='function' &&
@@ -22,7 +33,7 @@ export function bindings(m){
 }
 // Resource history can be empty when the game starts from a warm cache.
 // Prefer the game's own module URL so that we share its live tables.
-const known=['boot-edMHXMsK.js','boot-Bz8EROwG.js','boot-6XlmGVVQ.js','boot-C3iwc6_q.js']
+const known=['boot-CrqmEBoS.js','boot-edMHXMsK.js','boot-Bz8EROwG.js','boot-6XlmGVVQ.js','boot-C3iwc6_q.js']
 export async function desktop(load=url=>import(url)){
   const base=new URL('./assets/',document.baseURI).href
   const candidates=new Set()

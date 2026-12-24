@@ -345,7 +345,6 @@ export default function setup(api) {
   }
   api.registerSystem(sys)
   if(typeof document!=='undefined')api.registerSystem({name:'models',update:dressGround})
-  api.log('Vesper Dynasty ready • Ctrl+Shift+V')
   if(typeof document!=='undefined')return desktop().then(async core=>{
     if(!war.bind(core))api.warn('Vesper war hooks unavailable on this build.')
     front=invasion(api,core,ledger)
@@ -360,6 +359,7 @@ export default function setup(api) {
     }
     flight=!!installFlight(api,core)
     if(flight)api.patchTable({table:'ROSTERS',patch:{[owner]:{weights:{...api.getTable('ROSTERS')[owner].weights,[wisp]:.86,[razor]:.54}}}})
+    else api.warn('Vesper tactical aircraft unavailable on this build.')
     arms.bind(core)
     damage.bind(core)
     // An unavailable inspection panel must not prevent speech or model setup.
@@ -368,6 +368,7 @@ export default function setup(api) {
     if(signals)voice.captions(signals.show)
     else api.warn('Vesper speech bubble hook unavailable.')
     await loadModels(api,core).catch(e=>api.warn('Vesper Blender renderer unavailable. '+e.message))
+    if(front&&flight)api.log('Vesper Dynasty ready • Ctrl+Shift+V')
   }).catch(e=>api.warn('Vesper desktop hooks unavailable. '+e.message))
 }
 
