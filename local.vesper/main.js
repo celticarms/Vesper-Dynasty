@@ -236,7 +236,7 @@ export default function setup(api) {
     sound(api,'seal',squad(g)[0].pos)
     say(g,'The vault heard you. First contact in '+a.delay+'s.')
   })
-  const panel=tracker(()=>({c:current,g:game,book:ledger(current)}),wake)
+  const panel=tracker(()=>({c:current,g:game,book:ledger(current)}),wake,api)
   const refresh=c=>{current=c;if(game?.campaign!==c)game=null;panel.draw()}
   const campaign=c=>{war.campaign(c);front?.init(c);refresh(c)}
   // Vault progress belongs to the campaign. Ordinary garrisons instead
@@ -416,10 +416,18 @@ function drawRings(ctx,g,echoes){
 
 // The panel only reads campaign state. The wake button sends planet and site
 // identifiers through the game's host order and the host validates both.
-function tracker(read,wake) {
+function tracker(read,wake,api) {
   if(typeof document==='undefined')return {draw(){}}
   let box,last='',position,observer
   function close(){observer?.disconnect();box?.remove();box=null;last=''}
+  const inMenu=()=>document.body?.classList.contains('menu-title')||document.body?.classList.contains('menu-open')
+  function toggle(){
+    if(box)close()
+    else if(read().book&&!inMenu())open()
+  }
+  // Controls cannot bind Ctrl combinations. Retain the original shortcut
+  // and expose the same toggle without claiming a second key from other mods.
+  api.registerAction?.({id:ns+'guide',label:'Toggle the Vesper field guide',layers:'any',pad:'Vesper',run:toggle})
   function placePanel(){
     if(!box||!position)return
     const x=Math.max(0,Math.min(position.x,innerWidth-box.offsetWidth))
@@ -489,6 +497,7 @@ function tracker(read,wake) {
     box.setAttribute('aria-label','Vesper Dynasty')
     // All campaign and site names go through textContent in draw().
     box.innerHTML=`<style>
+      body.menu-title #vd-vault,body.menu-open #vd-vault{display:none}
       #vd-vault{position:fixed;z-index:2147483645;top:10vh;right:2vw;box-sizing:border-box;
         width:min(366px,94vw);max-height:79vh;overflow:auto;padding:20px 21px 14px;border:1px solid #4d7867;
         background:linear-gradient(150deg,#122c28fa,#081519fa 45%);box-shadow:0 14px 48px #0009;
@@ -496,7 +505,7 @@ function tracker(read,wake) {
       #vd-vault button{font:600 14px system-ui;cursor:pointer;border:1px solid #638d78;letter-spacing:.2px}
       #vd-vault .close{float:right;color:#cae9d8;background:transparent;width:29px;height:29px}
       #vd-vault .close:hover{background:#2a5045}
-      #vd-vault header{cursor:grab;touch-action:none;user-select:none;position:sticky;top:-20px;
+      #vd-vault header{display:block;cursor:grab;touch-action:none;user-select:none;position:sticky;top:-20px;
         padding:14px 20px 7px;margin:-20px -21px 0;background:#132c29;z-index:1}
       #vd-vault header:active{cursor:grabbing}
       #vd-vault header svg{float:left;margin:2px 12px 0 0}
@@ -566,13 +575,13 @@ function tracker(read,wake) {
     observer.observe(box)
   }
   window.addEventListener('keydown',e=>{
-    if(e.repeat||!read().book||e.target?.isContentEditable||['INPUT','TEXTAREA'].includes(e.target?.tagName))return
+    if(e.repeat||e.defaultPrevented||inMenu()||!read().book||e.target?.isContentEditable||
+       ['INPUT','TEXTAREA','SELECT'].includes(e.target?.tagName))return
     const key=e.ctrlKey&&e.shiftKey&&e.code==='KeyV'
     if(!key&&!(box&&e.code==='Escape'))return
     e.preventDefault()
     e.stopImmediatePropagation()
-    if(box)close()
-    else open()
+    toggle()
   },true)
   return {draw}
 }

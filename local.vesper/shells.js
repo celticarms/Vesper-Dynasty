@@ -94,7 +94,7 @@ export function dossiers(core,duty){
     style.id='vd-masks'
     const card='.dz-npc:has(dt[data-vd])'
     style.textContent=['.dz-pt','.dz-role','.dz-rank'].map(cls=>card+' '+cls).join(',')+
-      '{display:none}'+card+' .dz-head::before{content:"";flex:none;width:60px;height:60px;'+
+      '{display:none}'+card+' .dz-head::before{content:"";flex:none;width:40px;height:40px;'+
       'border:1px solid #458f72;background:#101f23 var(--vd-mask) center/contain no-repeat;image-rendering:pixelated}'+
       Object.keys(notes).map(k=>'.dz-npc:has(dt[data-vd="'+k+'"]){--vd-mask:url("data:image/svg+xml,'+mask(k)+'")}').join('\n')
     document.head.append(style)

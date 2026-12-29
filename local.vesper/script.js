@@ -60,6 +60,9 @@ export function speech(core){
     .vd-signal{display:block;padding:6px 9px;background:#091818f5;border:1px solid #448267;
       color:#89ffb0;box-shadow:0 2px 10px #0007;line-height:0}
     .vd-signal svg{max-width:min(294px,67vw);height:auto;filter:drop-shadow(0 0 3px #34ff8e80)}
+    /* The HUD sets transform to the speaker's projected position. Keep
+       that transform and align the glyphs above it like native bubbles. */
+    .ui-bubble[data-vesper]{width:max-content;translate:-50% calc(-100% - 8px)}
     .ui-bubble[data-vesper] .vd-signal{clip-path:polygon(0 0,calc(100% - 6px) 0,100% 6px,100% 100%,0 100%)}
     .ui-bubble[data-vesper]::after{content:"";display:block;margin:auto;width:0;border:5px solid transparent;border-top-color:#69f5ab}
   `

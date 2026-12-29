@@ -204,7 +204,15 @@ export function bindHands(core){
 let mat
 export async function loadModels(api,core){
   const base=new URL('./assets/',document.baseURI).href
-  const [T,{GLTFLoader}]=await Promise.all([import(base+'three-DNGhLaq4.js'),import(base+'GLTFLoader-Ds4xwL3n.js')])
+  const updated=core.rendererBuild===27744807
+  const [three,loaderFile]=updated?['three-BqrrMk75.js','GLTFLoader-CmijxN9h.js']:
+    ['three-DNGhLaq4.js','GLTFLoader-Ds4xwL3n.js']
+  const [lib,{GLTFLoader}]=await Promise.all([import(base+three),import(base+loaderFile)])
+  // Preserve the original mesh, group and material names in the local view.
+  const T=updated?{...lib,t:lib.u,w:lib.x,ac:lib.ad,J:lib.K,v:lib.w}:lib
+  if(T.t?.type!=='MeshLambertMaterial'||T.w?.type!=='MeshBasicMaterial'||T.ac?.type!=='ShaderMaterial'||
+     typeof T.v!=='function'||typeof T.J!=='function'||typeof GLTFLoader!=='function')
+    throw Error('Unsupported model renderer')
   mat=materials(T)
   const loader=new GLTFLoader()
   async function load([key,file]){
