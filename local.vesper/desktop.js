@@ -1,6 +1,19 @@
 // The desktop game renames private exports between releases. Translate
 // them only in Vesper's view of the module, preserving the live objects.
 export function bindings(m){
+  // Steam 27749666 kept the previous renderer, ships and actor types.
+  // Territory refresh, drone names and equipment moved together. Match
+  // the entire layout before exposing any mutable tables to the mod.
+  if(m.DO?.wildDog && typeof m.hE?.prototype?.update==='function' &&
+     typeof m.jb?.raider?.setup==='function' && m.AB?.corvette && m.AB.lander?.ai==='descend' &&
+     typeof m.TP==='function' && typeof m.n3==='function' && typeof m.eE==='function' &&
+     typeof m.hy==='function' && typeof m.r==='function' && typeof m.ab8?.swapWeapon==='function' &&
+     m.Jz?.quad?.props?.body && typeof m.g7?.spawnDrone==='function' &&
+     typeof m.Jx==='function' && m.Jx('local.vesper:razor')==='local.vesper:raiderRazor')return {
+    ...m,hN:m.jb,VK:m.AB,OJ:m.TP,RW:m.Xv,qe:m.sj,qf:m.sk,a0w:m.ab8,a0y:m.aba,oM:m.qO,
+    EP:m.Jz,EN:m.Jx,fy:m.g7,lr:m.n3,e1:m.eE,o8:m.hy,g:m.r,a0X:m.abA,a0_:m.abD,v7:m.sX,E2:m.IC,
+    rendererBuild:27744807
+  }
   // Steam 27744807. The renderer changed together with the game module.
   // Use the matching pair of assets and leave the game's exports intact.
   if(m.DO?.wildDog && typeof m.hE?.prototype?.update==='function' &&
@@ -45,7 +58,7 @@ export function bindings(m){
 }
 // Resource history can be empty when the game starts from a warm cache.
 // Prefer the game's own module URL so that we share its live tables.
-const known=['boot-CV1g4MUk.js','boot-CrqmEBoS.js','boot-edMHXMsK.js','boot-Bz8EROwG.js','boot-6XlmGVVQ.js','boot-C3iwc6_q.js']
+const known=['boot-BXxf1g9f.js','boot-CV1g4MUk.js','boot-CrqmEBoS.js','boot-edMHXMsK.js','boot-Bz8EROwG.js','boot-6XlmGVVQ.js','boot-C3iwc6_q.js']
 export async function desktop(load=url=>import(url)){
   const base=new URL('./assets/',document.baseURI).href
   const candidates=new Set()

@@ -58,7 +58,7 @@ test('Steam build 27560714 falls back to the prior filename without modifying sh
     if(url===previous)return Object.freeze(dec20)
     throw Error('Missing module')
   })
-  assert.deepEqual(calls,[current,dec23URL,previous])
+  assert.deepEqual(calls,[current,dec28URL,dec23URL,previous])
   const keys={hN:'hT',VK:'W3',OJ:'O$',RW:'Sf',qe:'ql',qf:'qm',a0w:'a0S',a0y:'a0U',oM:'oT',
     EP:'F5',EN:'F3',fy:'fA',lr:'ly',o8:'oe',a0X:'a1h',a0_:'a1k',v7:'vm',E2:'Ei'}
   for(const [key,source] of Object.entries(keys))assert.equal(core[key],dec20[source],key)
@@ -115,7 +115,8 @@ test('a missing or read-only card hook leaves other systems available',()=>{
   assert.equal(dossiers({}),false)
   assert.equal(dossiers({RW:Object.freeze([]),qe(){}}),false)
 })
-const current=assets+'boot-CV1g4MUk.js'
+const dec28URL=assets+'boot-CV1g4MUk.js'
+const current=assets+'boot-BXxf1g9f.js'
 const dec28={
   DO:game.zH,hE:Actor,jb:types,AB:dec20.W3,TL(){},Xr:[],Xs:[],sj(){},sk(){},
   ab4:dec20.a0S,ab6:dec20.a0U,qO:{frame:0},Jv:dec20.F5,Jt:latest.Gm,g7:dec20.fA,
@@ -124,8 +125,8 @@ const dec28={
 test('Steam 27744807 binds the new renderer, combat, voice, card and save APIs with no asset history',async t=>{
   session(t)
   const seen=[]
-  const core=await desktop(async url=>{seen.push(url);return Object.freeze(dec28)})
-  assert.deepEqual(seen,[current])
+  const core=await desktop(async url=>{seen.push(url);if(url===dec28URL)return Object.freeze(dec28);throw Error("missing")})
+  assert.deepEqual(seen,[current,dec28URL])
   const keys={hN:'jb',VK:'AB',OJ:'TL',RW:'Xr',qe:'sj',qf:'sk',a0w:'ab4',a0y:'ab6',oM:'qO',
     EP:'Jv',EN:'Jt',fy:'g7',lr:'n3',e1:'eE',o8:'hy',g:'r',a0X:'abw',a0_:'abz',v7:'sX',E2:'Iy'}
   for(const [key,source] of Object.entries(keys))assert.equal(core[key],dec28[source],key)
@@ -141,4 +142,30 @@ test('Steam 27744807 rejects mismatched gameplay exports while the card stays op
   const core=bindings({...dec28,Xr:undefined,sj:undefined})
   assert.equal(dossiers(core),false)
   assert.equal(core.VK,dec28.AB)
+})
+
+const dec29={
+  DO:game.zH,hE:Actor,jb:types,AB:dec20.W3,TP(){},Xv:[],sj(){},sk(){},
+  ab8:dec20.a0S,aba:dec20.a0U,qO:{frame:0},Jz:dec20.F5,Jx:latest.Gm,g7:dec20.fA,
+  n3(){},eE(){},hy(){},r(){},abA:game.a1g,abD:dec20.a1k,sX(){},IC:{},
+  // This is still a function on the new build, but no longer refreshes territory.
+  TL(){throw Error('obsolete territory export')},Xr:[]
+}
+test('Steam 27749666 resolves the game module without browser discovery and keeps the matching renderer',async t=>{
+  session(t)
+  const calls=[]
+  const core=await desktop(async url=>{calls.push(url);return Object.freeze(dec29)})
+  assert.deepEqual(calls,[current])
+  const keys={hN:'jb',VK:'AB',OJ:'TP',RW:'Xv',qe:'sj',qf:'sk',a0w:'ab8',a0y:'aba',oM:'qO',
+    EP:'Jz',EN:'Jx',fy:'g7',lr:'n3',e1:'eE',o8:'hy',g:'r',a0X:'abA',a0_:'abD',v7:'sX',E2:'IC'}
+  for(const [key,source] of Object.entries(keys))assert.equal(core[key],dec29[source],key)
+  assert.equal(core.rendererBuild,bindings(dec28).rendererBuild)
+  assert.notEqual(core.RW,dec29.Xr)
+})
+test('Steam 27749666 refuses partial layouts even when old aliases still exist',()=>{
+  for(const key of ['DO','hE','jb','AB','TP','n3','eE','hy','r','ab8','Jz','Jx','g7']){
+    assert.throws(()=>bindings({...dec29,[key]:undefined}),/Unrecognised/,key)
+  }
+  assert.throws(()=>bindings({...dec29,Jx:id=>id}),/Unrecognised/)
+  assert.equal(dossiers(bindings({...dec29,Xv:undefined})),false)
 })

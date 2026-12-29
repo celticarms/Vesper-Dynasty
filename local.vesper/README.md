@@ -1,8 +1,10 @@
-# Vesper Dynasty 0.5.4
+# Vesper Dynasty 0.5.5
 
 **By celticarms** · Public beta for Dropnauts · [Releases](https://github.com/celticarms/Vesper-Dynasty/releases) · [Report an issue](https://github.com/celticarms/Vesper-Dynasty/issues/new)
 
 The last inhabitants of a dying star stored their memories in an army of metal shells. Every vault still believes it guards the capital.
+
+**New in 0.5.5** · Restores Nightspire invasions, tactical aircraft, weapons, inspection cards, robotic voices and model loading on Steam build 27749666. Existing vaults and invasions keep their progress. Model files, damage, wave sizes and Cantor timing are unchanged.
 
 **New in 0.5.4** · Restores invasions, aircraft, weapons, speech and all 17 models on Steam build 27744807. Machine portraits and glyph bubbles fit the new HUD. The movable field guide keeps **Ctrl+Shift+V** and now has a Vesper action in **Settings → Controls → Mods**. Wave sizes, damage, Cantor timing and campaign data are unchanged.
 
@@ -88,7 +90,7 @@ The faction can take up to three eligible systems on a **new** map. Existing cam
 
 Without script consent, the faction, equipment, original outfits, prop recipes and weapon sounds still load. The glowing Blender models, invasions, fleet, tactical drones, vaults, escorts, reconstruction, universal hostility, machine portraits, gun correction, robotic audio, glyphs and the Soylent exclusion require **Run Code**.
 
-This beta targets Dropnauts for Windows `0.1.0+20261228.2216.9efecc7e`. The script adapts the Voraxis Hive approach to campaign tracking, permanent hostility, burial and tactical UI. It uses documented systems, events, campaign fields, sounds, actions and orders. The war module, battlefield feuds, soldier setup, movement, navigation, equipment, tracer effects, vehicle replacement, speech, inspection panels, colony jobs, snapshots and rewards use private game interfaces. Recheck them after game updates.
+This beta targets Dropnauts for Windows `0.1.0+20261229.0325.d04f608e`. The script adapts the Voraxis Hive approach to campaign tracking, permanent hostility, burial and tactical UI. It uses documented systems, events, campaign fields, sounds, actions and orders. The war module, battlefield feuds, soldier setup, movement, navigation, equipment, tracer effects, vehicle replacement, speech, inspection panels, colony jobs, snapshots and rewards use private game interfaces. Recheck them after game updates.
 
 The 17 GLBs in `models` use the game's private Three.js renderer. The script shares geometry across units and draws green halos around luminous details. The light does not change visibility or combat. A missing model falls back to its original outfit or prop. Captured weapons on human soldiers keep the game's hand renderer. Flight slots, hover physics, orbital classes and effects, faction control and voice filtering also use private interfaces specific to this game build.
 
